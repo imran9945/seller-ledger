@@ -11,9 +11,9 @@ Shows online sellers what they really keep, from the order files they can alread
 
 ## The problem
 
-Marketplaces show sales. A seller needs to know what is left after stock, fees, postage and everything else. The numbers are all there, spread over several exports and a spreadsheet that broke in March.
+Marketplaces show sales. A seller needs to know what is left after stock, fees, postage and everything else. The numbers are all there, spread over several exports and a spreadsheet.
 
-I help run eBay accounts, and this is the page I want to see first.
+I co-run a business that manages eBay accounts, so the problem is a familiar one.
 
 ## What it does
 
