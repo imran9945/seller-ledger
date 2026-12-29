@@ -1,6 +1,6 @@
 # Security
 
-Please report a vulnerability privately, in a message to [Muhammad Imran on LinkedIn](https://www.linkedin.com/in/muhammad-imran-975653162), not in a public issue.
+Please report a vulnerability privately through [GitHub's private reporting form](https://github.com/imran9945/seller-ledger/security/advisories/new), not in a public issue.
 Include the steps to reproduce it and what an attacker could do with it.
 
 Only the latest version on `main` gets fixes.
