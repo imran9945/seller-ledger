@@ -1,0 +1,205 @@
+Sale date,Order number,SKU,Item title,Channel,Quantity,Total price,Fees,Postage cost
+08/12/2026,S1000,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+08/12/2026,S1001,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+08/12/2026,S1002,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+08/12/2026,S1003,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+08/12/2026,S1004,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+08/12/2026,S1005,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+08/12/2026,S1006,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+09/12/2026,S1007,MUG-BLU,"Stoneware mug, blue",Own shop,1,12.99,0.68,3.39
+09/12/2026,S1008,LMP-DSK,"Folding desk lamp",Own shop,1,24.50,1.01,4.19
+09/12/2026,S1009,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+09/12/2026,S1010,CSE-15M,"Phone case, clear",eBay,2,15.98,2.30,1.65
+09/12/2026,S1011,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+09/12/2026,S1012,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+09/12/2026,S1013,CLK-WAL,"Wall clock, oak",eBay,1,32.00,4.21,5.25
+10/12/2026,S1014,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+10/12/2026,S1015,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+10/12/2026,S1016,LMP-DSK,"Folding desk lamp",Etsy,1,24.50,2.93,4.19
+10/12/2026,S1017,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+10/12/2026,S1018,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+10/12/2026,S1019,PLT-SET,"Side plates, set of four",Etsy,2,37.98,4.35,5.95
+10/12/2026,S1020,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+11/12/2026,S1021,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+11/12/2026,S1022,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+11/12/2026,S1023,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+11/12/2026,S1024,CSE-15M,"Phone case, clear",Etsy,2,15.98,2.04,1.65
+11/12/2026,S1025,BAG-TOT,"Canvas tote bag",Etsy,1,11.50,1.57,2.55
+11/12/2026,S1026,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+11/12/2026,S1027,CLK-WAL,"Wall clock, oak",Own shop,1,32.00,1.23,5.25
+12/12/2026,S1028,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+12/12/2026,S1029,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+12/12/2026,S1030,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+12/12/2026,S1031,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+12/12/2026,S1032,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+12/12/2026,S1033,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+12/12/2026,S1034,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+12/12/2026,S1035,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+12/12/2026,S1036,PLT-SET,"Side plates, set of four",Etsy,1,18.99,2.35,5.95
+12/12/2026,S1037,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+12/12/2026,S1038,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+13/12/2026,S1039,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+13/12/2026,S1040,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+13/12/2026,S1041,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+13/12/2026,S1042,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+13/12/2026,S1043,CSE-15M,"Phone case, clear",Own shop,1,7.99,0.53,1.65
+13/12/2026,S1044,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+13/12/2026,S1045,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+13/12/2026,S1046,PLT-SET,"Side plates, set of four",eBay,1,18.99,2.66,5.95
+13/12/2026,S1047,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+13/12/2026,S1048,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+14/12/2026,S1049,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+14/12/2026,S1050,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+14/12/2026,S1051,LMP-DSK,"Folding desk lamp",Etsy,1,24.50,2.93,4.19
+14/12/2026,S1052,CSE-15M,"Phone case, clear",eBay,2,15.98,2.30,1.65
+14/12/2026,S1053,CSE-15M,"Phone case, clear",Own shop,1,7.99,0.53,1.65
+14/12/2026,S1054,PLT-SET,"Side plates, set of four",Own shop,1,18.99,0.85,5.95
+14/12/2026,S1055,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+15/12/2026,S1056,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+15/12/2026,S1057,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+15/12/2026,S1058,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+15/12/2026,S1059,CSE-15M,"Phone case, clear",eBay,2,15.98,2.30,1.65
+15/12/2026,S1060,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+15/12/2026,S1061,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+15/12/2026,S1062,PLT-SET,"Side plates, set of four",Own shop,1,18.99,0.85,5.95
+15/12/2026,S1063,CBL-USB,"USB-C cable, 2 m",Own shop,1,6.49,0.49,1.25
+15/12/2026,S1064,CLK-WAL,"Wall clock, oak",eBay,1,32.00,4.21,5.25
+16/12/2026,S1065,MUG-BLU,"Stoneware mug, blue",Own shop,1,12.99,0.68,3.39
+16/12/2026,S1066,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+16/12/2026,S1067,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+16/12/2026,S1068,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+16/12/2026,S1069,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+16/12/2026,S1070,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+16/12/2026,S1071,BAG-TOT,"Canvas tote bag",Etsy,1,11.50,1.57,2.55
+16/12/2026,S1072,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+16/12/2026,S1073,CLK-WAL,"Wall clock, oak",Etsy,1,32.00,3.72,5.25
+17/12/2026,S1074,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+17/12/2026,S1075,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+17/12/2026,S1076,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+17/12/2026,S1077,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+17/12/2026,S1078,CSE-15M,"Phone case, clear",Etsy,2,15.98,2.04,1.65
+17/12/2026,S1079,CSE-15M,"Phone case, clear",Own shop,1,7.99,0.53,1.65
+17/12/2026,S1080,BAG-TOT,"Canvas tote bag",Etsy,1,11.50,1.57,2.55
+17/12/2026,S1081,PLT-SET,"Side plates, set of four",eBay,1,18.99,2.66,5.95
+17/12/2026,S1082,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+17/12/2026,S1083,CBL-USB,"USB-C cable, 2 m",Own shop,1,6.49,0.49,1.25
+17/12/2026,S1084,CLK-WAL,"Wall clock, oak",eBay,1,32.00,4.21,5.25
+18/12/2026,S1085,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+18/12/2026,S1086,LMP-DSK,"Folding desk lamp",Etsy,1,24.50,2.93,4.19
+18/12/2026,S1087,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+18/12/2026,S1088,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+18/12/2026,S1089,BAG-TOT,"Canvas tote bag",Etsy,1,11.50,1.57,2.55
+18/12/2026,S1090,PLT-SET,"Side plates, set of four",eBay,1,18.99,2.66,5.95
+18/12/2026,S1091,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+19/12/2026,S1092,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+19/12/2026,S1093,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+19/12/2026,S1094,MUG-BLU,"Stoneware mug, blue",Own shop,2,25.98,1.05,3.39
+19/12/2026,S1095,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+19/12/2026,S1096,LMP-DSK,"Folding desk lamp",Etsy,1,24.50,2.93,4.19
+19/12/2026,S1097,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+19/12/2026,S1098,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+19/12/2026,S1099,CSE-15M,"Phone case, clear",eBay,2,15.98,2.30,1.65
+19/12/2026,S1100,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+19/12/2026,S1101,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+19/12/2026,S1102,PLT-SET,"Side plates, set of four",eBay,1,18.99,2.66,5.95
+19/12/2026,S1103,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+19/12/2026,S1104,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+19/12/2026,S1105,CLK-WAL,"Wall clock, oak",Etsy,1,32.00,3.72,5.25
+20/12/2026,S1106,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+20/12/2026,S1107,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+20/12/2026,S1108,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+20/12/2026,S1109,CSE-15M,"Phone case, clear",Own shop,2,15.98,0.76,1.65
+20/12/2026,S1110,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+20/12/2026,S1111,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+20/12/2026,S1112,BAG-TOT,"Canvas tote bag",eBay,2,23.00,3.14,2.55
+20/12/2026,S1113,BAG-TOT,"Canvas tote bag",Own shop,2,23.00,0.97,2.55
+20/12/2026,S1114,PLT-SET,"Side plates, set of four",Etsy,2,37.98,4.35,5.95
+20/12/2026,S1115,CBL-USB,"USB-C cable, 2 m",Own shop,1,6.49,0.49,1.25
+20/12/2026,S1116,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+20/12/2026,S1117,CLK-WAL,"Wall clock, oak",eBay,1,32.00,4.21,5.25
+21/12/2026,S1118,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+21/12/2026,S1119,MUG-BLU,"Stoneware mug, blue",eBay,2,25.98,3.49,3.39
+21/12/2026,S1120,LMP-DSK,"Folding desk lamp",Etsy,1,24.50,2.93,4.19
+21/12/2026,S1121,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+21/12/2026,S1122,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+21/12/2026,S1123,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+21/12/2026,S1124,PLT-SET,"Side plates, set of four",eBay,1,18.99,2.66,5.95
+21/12/2026,S1125,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+21/12/2026,S1126,CBL-USB,"USB-C cable, 2 m",eBay,2,12.98,1.94,1.25
+22/12/2026,S1127,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+22/12/2026,S1128,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+22/12/2026,S1129,CSE-15M,"Phone case, clear",Own shop,1,7.99,0.53,1.65
+22/12/2026,S1130,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+22/12/2026,S1131,BAG-TOT,"Canvas tote bag",Etsy,2,23.00,2.78,2.55
+22/12/2026,S1132,PLT-SET,"Side plates, set of four",eBay,1,18.99,2.66,5.95
+22/12/2026,S1133,CBL-USB,"USB-C cable, 2 m",eBay,2,12.98,1.94,1.25
+22/12/2026,S1134,CBL-USB,"USB-C cable, 2 m",eBay,2,12.98,1.94,1.25
+22/12/2026,S1135,CLK-WAL,"Wall clock, oak",eBay,1,32.00,4.21,5.25
+23/12/2026,S1136,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+23/12/2026,S1137,MUG-BLU,"Stoneware mug, blue",Own shop,1,12.99,0.68,3.39
+23/12/2026,S1138,LMP-DSK,"Folding desk lamp",Own shop,1,24.50,1.01,4.19
+23/12/2026,S1139,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+23/12/2026,S1140,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+23/12/2026,S1141,BAG-TOT,"Canvas tote bag",Etsy,1,11.50,1.57,2.55
+23/12/2026,S1142,PLT-SET,"Side plates, set of four",Etsy,1,18.99,2.35,5.95
+23/12/2026,S1143,CBL-USB,"USB-C cable, 2 m",Own shop,1,6.49,0.49,1.25
+23/12/2026,S1144,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+24/12/2026,S1145,MUG-BLU,"Stoneware mug, blue",Own shop,1,12.99,0.68,3.39
+24/12/2026,S1146,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+24/12/2026,S1147,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+24/12/2026,S1148,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+24/12/2026,S1149,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+24/12/2026,S1150,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+24/12/2026,S1151,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+24/12/2026,S1152,PLT-SET,"Side plates, set of four",Own shop,2,37.98,1.40,5.95
+24/12/2026,S1153,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+25/12/2026,S1154,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+25/12/2026,S1155,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+25/12/2026,S1156,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+25/12/2026,S1157,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+25/12/2026,S1158,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+25/12/2026,S1159,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+25/12/2026,S1160,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+25/12/2026,S1161,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+25/12/2026,S1162,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+25/12/2026,S1163,CLK-WAL,"Wall clock, oak",eBay,1,32.00,4.21,5.25
+26/12/2026,S1164,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+26/12/2026,S1165,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+26/12/2026,S1166,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+26/12/2026,S1167,LMP-DSK,"Folding desk lamp",Etsy,1,24.50,2.93,4.19
+26/12/2026,S1168,LMP-DSK,"Folding desk lamp",Etsy,1,24.50,2.93,4.19
+26/12/2026,S1169,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+26/12/2026,S1170,CSE-15M,"Phone case, clear",Own shop,1,7.99,0.53,1.65
+26/12/2026,S1171,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+26/12/2026,S1172,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+26/12/2026,S1173,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+26/12/2026,S1174,PLT-SET,"Side plates, set of four",Own shop,2,37.98,1.40,5.95
+26/12/2026,S1175,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+26/12/2026,S1176,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+26/12/2026,S1177,CLK-WAL,"Wall clock, oak",eBay,1,32.00,4.21,5.25
+27/12/2026,S1178,MUG-BLU,"Stoneware mug, blue",Etsy,2,25.98,3.09,3.39
+27/12/2026,S1179,MUG-BLU,"Stoneware mug, blue",eBay,1,12.99,1.95,3.39
+27/12/2026,S1180,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+27/12/2026,S1181,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+27/12/2026,S1182,LMP-DSK,"Folding desk lamp",Own shop,1,24.50,1.01,4.19
+27/12/2026,S1183,CSE-15M,"Phone case, clear",Own shop,1,7.99,0.53,1.65
+27/12/2026,S1184,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+27/12/2026,S1185,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+27/12/2026,S1186,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+27/12/2026,S1187,BAG-TOT,"Canvas tote bag",eBay,1,11.50,1.77,2.55
+27/12/2026,S1188,PLT-SET,"Side plates, set of four",eBay,2,37.98,4.92,5.95
+27/12/2026,S1189,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+27/12/2026,S1190,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
+27/12/2026,S1191,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+27/12/2026,S1192,CLK-WAL,"Wall clock, oak",eBay,1,32.00,4.21,5.25
+28/12/2026,S1193,MUG-BLU,"Stoneware mug, blue",Own shop,1,12.99,0.68,3.39
+28/12/2026,S1194,MUG-BLU,"Stoneware mug, blue",Etsy,1,12.99,1.72,3.39
+28/12/2026,S1195,LMP-DSK,"Folding desk lamp",eBay,1,24.50,3.32,4.19
+28/12/2026,S1196,CSE-15M,"Phone case, clear",Etsy,1,7.99,1.20,1.65
+28/12/2026,S1197,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+28/12/2026,S1198,CSE-15M,"Phone case, clear",eBay,1,7.99,1.35,1.65
+28/12/2026,S1199,BAG-TOT,"Canvas tote bag",eBay,2,23.00,3.14,2.55
+28/12/2026,S1200,BAG-TOT,"Canvas tote bag",Etsy,1,11.50,1.57,2.55
+28/12/2026,S1201,PLT-SET,"Side plates, set of four",eBay,1,18.99,2.66,5.95
+28/12/2026,S1202,CBL-USB,"USB-C cable, 2 m",eBay,1,6.49,1.17,1.25
+28/12/2026,S1203,CBL-USB,"USB-C cable, 2 m",Etsy,1,6.49,1.04,1.25
