@@ -1,6 +1,7 @@
 import type { Server } from "node:http";
 import type { AddressInfo } from "node:net";
-import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
+import { format } from "node:util";
+import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Db } from "../core/db.ts";
 import { Attempts } from "../server/accounts.ts";
 import { createApp } from "../server/app.ts";
@@ -190,4 +191,23 @@ describe.each(databases)("server on %s", (_, open) => {
   it("reports that it is healthy", async () => {
     expect((await visitor()("GET", "/healthz")).body).toEqual({ status: "ok" });
   });
+});
+
+it("logs a failure without reading the address as formatting", async () => {
+  const log = vi.spyOn(console, "error").mockImplementation(() => {});
+  const broken = {
+    query: () => Promise.reject(new Error("database is down")),
+  } as unknown as Db;
+  const server = createApp(broken, { secureCookies: false, attempts: new Attempts(3) }).listen(0);
+  try {
+    const { port } = server.address() as AddressInfo;
+    const response = await fetch(`http://localhost:${port}/api/%s`, { headers: { cookie: "session=x" } });
+    expect(response.status).toBe(500);
+    expect(await response.text()).not.toContain("database");
+    const [first, ...rest] = log.mock.calls[0] ?? [];
+    expect(format(first, ...rest)).toMatch(/^GET \/api\/%s Error: database is down/);
+  } finally {
+    server.close();
+    log.mockRestore();
+  }
 });

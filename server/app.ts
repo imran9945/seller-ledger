@@ -179,7 +179,8 @@ export function createApp(db: Db, options: AppOptions) {
     // Express marks errors that are safe to show, such as broken JSON or a body that is too large.
     const status = error instanceof HttpError ? error.status : exposedStatus(error);
     if (status) return void res.status(status).json({ error: (error as Error).message });
-    console.error(`${req.method} ${req.path}`, error);
+    // The path is passed as a value, so a "%s" in an address is not read as formatting.
+    console.error("%s %s", req.method, req.path, error);
     res.status(500).json({ error: "Something went wrong on our side. Try again" });
   });
   return app;
